@@ -1,5 +1,3 @@
-# Installed Version
-
 On this page, you will find instructions on how to add custom Minecraft versions (such as **Forge**, **Fabric**, **NeoForge**, etc.) to the application.
 
 > [!IMPORTANT]
@@ -60,7 +58,7 @@ To install the version in the right place, you need to know the exact location o
 ### 3. Select the Directory in the Installer
 
 > [!NOTE]
-> If you skipped the previous step (*2. Find the Directory Path*): \
+> If you skipped the previous step: \
 > Simply replace `.minecraft` at the end of the path (red frame) with `.MiniCube\Meta`, then skip directly to sub-step 2.
 
 **1.** In the section framed in **red** on the installer, replace the existing path with the path you copied in the previous step.
