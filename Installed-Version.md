@@ -1,11 +1,8 @@
 On this page, you will find instructions on how to add custom Minecraft versions (such as **Forge**, **Fabric**, **NeoForge**, etc.) to the application.
 
-> [!IMPORTANT]
-> This page only explains how to install **mod loaders**! \
-> The example below uses Fabric, but the procedure is almost identical for all other loaders.
-
 > [!WARNING]
-> Only **Forge**, **Fabric**, **NeoForge**, and **Quilt** have been tested and are officially supported by our application. Installing any other loader/custom version is not recommended. If you wish to try other loaders, you do so at your own risk.
+> Only **Forge**, **Fabric**, **NeoForge**, and **Quilt** have been tested and are officially supported by our application. Installing any other loader/custom version is not recommended. If you wish to try other loaders, you do so at your own risk. \
+> This feature remains fairly experimental, some older loader versions do not work, so I advise you to use the most recent loader versions.
 
 ## Download the Installer
 
@@ -15,6 +12,9 @@ Here are the links to the official websites to download the installers for the s
 * [**Fabric**](https://fabricmc.net/use/installer/)
 * [**NeoForge**](https://neoforged.net/)
 * [**Quilt**](https://quiltmc.org/en/install/client/)
+
+> [!NOTE]
+> The example below uses Fabric, but the procedure is almost identical for all other loaders.
 
 ## Install the Version
 
